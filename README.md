@@ -1,16 +1,17 @@
+# Personal Use Fork
 # Sega Channel 42 launcher for FieldStation42
 
-A community launcher that connects a Raspberry Pi RetroArch setup to a FieldStation42 executable channel. It launches full-screen, selects a different Sega Channel Revival ROM by calendar month, and prevents duplicate launches. Unofficial; not affiliated with Sega.
+A community launcher that connects a homelab (x86_64) RetroArch setup to a FieldStation42 executable channel. It launches full-screen, selects a different Sega Channel Revival ROM by calendar month, and prevents duplicate launches. Unofficial; not affiliated with Sega.
 
 ## Release status
 
-Draft prepared from the working node1 backup dated 2026-10-31T02:36Z. Live SSH authentication was unavailable during packaging. The launcher syntax and installer are checked locally; a fresh Raspberry Pi installation and channel-switching test are still required. This package does not implement the Revival game menu itself: that comes from the user-supplied ROM. It does not contain all of FieldStation42 or modify its player.
+Draft prepared from the working node1 backup dated 2026-10-31T02:36Z. Live SSH authentication was unavailable during packaging. The launcher syntax and installer are checked locally; a Linux installation and channel-switching test are still required. This package does not implement the Revival game menu itself: that comes from the user-supplied ROM. It does not contain all of FieldStation42 or modify its player.
 
 ## Requirements
 
-- Raspberry Pi with a working graphical desktop and audio. The source setup used an X11 display at :0; other display sessions may need configuration.
+- A x86_64 system with a working graphical desktop and audio. The source setup used an X11 display at :0; other display sessions may need configuration.
 - RetroArch installed and working with your controller; `flock` (normally provided by util-linux).
-- A compatible Genesis Plus GX expanded-ROM libretro core for your Pi architecture. Large Revival images require an appropriate expanded-ROM core; do not assume a standard Genesis core supports them.
+- A compatible Genesis Plus GX expanded-ROM libretro core for your x86_64 architecture. Large Revival images require an appropriate expanded-ROM core; do not assume a standard Genesis core supports them.
 - Your own compatible ROM files.
 - For channel integration, a FieldStation42 build supporting `network_type: executable` and `executable_command`. Check your installed build first. Channel number 42 must be free, or choose another number.
 
